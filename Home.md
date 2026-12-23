@@ -1,5 +1,11 @@
 # kOA-Wormhole
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The owner source ledger and v2 demo distinguish suggested destinations, local context return and live owner authorization.
+>
+> **Version/scope: ** v2 (offline navigation prototype). See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Click the kOA logo to jump to a task, then return to where you left off.**
 
 A teacher can leave a draft lesson to consult a university course. A city coordinator can switch between worlds while keeping the Decisions view open. A web editor can jump straight to a publication step and see which approval is missing.

@@ -1,3 +1,7 @@
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The ledger pins Workflow/Graph and world inputs; preserve universe_key/world_key, active owner context and source boundaries. A static preview does not establish service availability, SSO or permission. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Open a case or a precise step
 
 Search from **Explorer**. Use a workflow ID by itself to open its case, or add a decision ID to select a particular step.

@@ -1,3 +1,7 @@
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** Use the actual source revision and owner confirmation for a destination. The catalogue contains 100 role records, 695 suggested role mappings and 170 workshop decisions; these mappings are not production route bindings. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Connect one workflow first
 
 Start with two people acting on the same item. For example, the inspector needs a plan revision and its evidence. The site supervisor needs a field observation and a way to send it. Give both people the same Workroom, then identify which controls each needs at that step.

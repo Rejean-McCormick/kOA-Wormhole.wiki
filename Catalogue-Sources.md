@@ -1,3 +1,7 @@
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The current v2 HTML combines a bilingual indexed catalogue with role/workshop simulations; the original street pilot remains a separate artifact. Existing integration markers open the local launcher rather than silently handing over authority. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## What the catalogue represents
 
 The prototype uses source snapshots so its searches are reproducible offline. The inventory describes what was indexed for the demonstration. A connected installation must check active releases, availability and access before showing a destination.
