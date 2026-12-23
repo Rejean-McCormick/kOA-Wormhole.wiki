@@ -18,7 +18,7 @@ The 13 Mosaic scenarios can appear in Konnaxion, Workflow Studio and the referen
 - [Ékole Québec](https://github.com/Rejean-McCormick/Ekole-Quebec/blob/632cf3150842472edd08cafaad3c3feb809be5c3/pack.json) and [Ékole Pastorale](https://github.com/Rejean-McCormick/Ekole-Pastorale/blob/6ad747a0d548f7b96256da5e1f0bfb0df884bd7e/pack.json) identify separate collections and publication states.
 - [UCKK site context](https://github.com/Rejean-McCormick/UCKK/blob/47c2cb8dc9c4ac34240776a2cbceca3591cc5010/local/uckk/classes/local/public_site_context.php) identifies the academic site behind shared page paths.
 - [Workflow 1.1.0 role files](https://github.com/Rejean-McCormick/kOA-Workflow/tree/831d721e632e7dc14f53ec08a3bf08c197d00152/data/roles) supply the role records and their decisions.
-- [kOA Graph world connections](https://github.com/Rejean-McCormick/kOA-Digital-Ecosystem-GitHub-Audit/blob/bba6826cc1236bca600ef70c11cecf389612d196/docs/data/koa-world-connections.v1.json) supply bilingual labels, keywords and proposed relationships.
+- [kOA Graph world connections](https://github.com/Rejean-McCormick/kOA-Audit/blob/bba6826cc1236bca600ef70c11cecf389612d196/docs/data/koa-world-connections.v1.json) supply bilingual labels, keywords and proposed relationships.
 - [Koali Spaces module selector](https://github.com/Rejean-McCormick/Koali-Spaces/blob/7538127f777e95b9049bb45f45967aad199c8928/src/components/shell/ModuleSelector.tsx) provides the starting point for a connected product selector.
 
 ## Updating the index
